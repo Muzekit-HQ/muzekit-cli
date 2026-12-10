@@ -1,0 +1,48 @@
+{
+  "name": "muzekit",
+  "version": "0.1.0",
+  "description": "Muzekit CLI: add the white-label image and video editor to your app, and manage templates, renders and users from the terminal. Built for coding agents.",
+  "keywords": [
+    "muzekit",
+    "cli",
+    "design editor",
+    "image editor sdk",
+    "video editor sdk",
+    "white label editor",
+    "mcp",
+    "agent"
+  ],
+  "homepage": "https://muzekit.com/docs/cli",
+  "author": "Rishi Mohan",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "muzekit": "dist/muzekit.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node bin/dev.js",
+    "test": "vitest run --dir src && node --test \"kit/src/**/*.test.mjs\"",
+    "prepublishOnly": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@cli/kit": "file:./kit",
+    "esbuild": "0.27.3",
+    "vitest": "^4.1.11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muzekit-HQ/muzekit-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Muzekit-HQ/muzekit-cli/issues"
+  }
+}
